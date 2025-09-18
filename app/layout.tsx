@@ -5,15 +5,15 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'AI ControlTower for Founders - One cockpit for your startup',
-  description: 'Get your daily briefing: top 3 priorities, company/project health, and AI meeting notes — all in one place.',
-  keywords: 'startup, founders, AI dashboard, project management, business intelligence',
-  authors: [{ name: 'AI ControlTower' }],
+  title: 'ORB - AI-Powered Startup Management Platform',
+  description: 'Streamline your startup operations with AI-powered insights, automated workflows, and intelligent decision-making tools.',
+  keywords: 'startup, founders, AI platform, business automation, startup management, ORB',
+  authors: [{ name: 'ORB' }],
   viewport: 'width=device-width, initial-scale=1',
   themeColor: '#ff4d4d',
   openGraph: {
-    title: 'AI ControlTower for Founders - One cockpit for your startup',
-    description: 'Get your daily briefing: top 3 priorities, company/project health, and AI meeting notes — all in one place.',
+    title: 'ORB - AI-Powered Startup Management Platform',
+    description: 'Streamline your startup operations with AI-powered insights, automated workflows, and intelligent decision-making tools.',
     type: 'website',
   },
 };

@@ -44,22 +44,22 @@ export default function HeroSection() {
           {/* Hero Content */}
           <div className={`space-y-8 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
-              <span className="inline-block">👉</span> One cockpit for your startup —{' '}
+              <span className="inline-block">🚀</span> Revolutionize your startup with{' '}
               <span className="bg-gradient-to-r from-primary-red to-primary-coral bg-clip-text text-transparent">
-                AI ControlTower for Founders
+                ORB
               </span>
             </h1>
             
             <p className="text-xl text-gray-600 leading-relaxed max-w-2xl">
-              Get your daily briefing: top 3 priorities, company/project health, and AI meeting notes — all in one place.
+              The AI-powered platform that streamlines operations, automates workflows, and provides intelligent insights for startup success.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <button className="cta-button animate-pulse-glow">
-                🚀 Join Early Access
+                ✨ Get Early Access
               </button>
               <button className="px-8 py-4 border-2 border-gray-200 text-gray-700 font-semibold rounded-xl hover:border-primary-red hover:text-primary-red transition-all duration-300">
-                Watch Demo
+                Learn More
               </button>
             </div>
           </div>
@@ -80,31 +80,31 @@ export default function HeroSection() {
                     <div className="text-sm text-gray-500">Today's Briefing</div>
                   </div>
                   
-                  {/* Priority items */}
+                  {/* ORB insights */}
                   <div className="space-y-3">
                     <div className="flex items-center space-x-3 p-3 bg-red-50 rounded-lg">
                       <div className="w-2 h-2 bg-primary-red rounded-full"></div>
-                      <span className="text-sm text-gray-700">Review Q4 metrics</span>
+                      <span className="text-sm text-gray-700">AI Priority: Review Q4 metrics</span>
                     </div>
                     <div className="flex items-center space-x-3 p-3 bg-orange-50 rounded-lg">
                       <div className="w-2 h-2 bg-orange-400 rounded-full"></div>
-                      <span className="text-sm text-gray-700">Team sync at 2pm</span>
+                      <span className="text-sm text-gray-700">Smart Schedule: Team sync</span>
                     </div>
                     <div className="flex items-center space-x-3 p-3 bg-green-50 rounded-lg">
                       <div className="w-2 h-2 bg-green-400 rounded-full"></div>
-                      <span className="text-sm text-gray-700">Deploy v2.1</span>
+                      <span className="text-sm text-gray-700">Auto Task: Deploy v2.1</span>
                     </div>
                   </div>
                   
-                  {/* Health indicators */}
+                  {/* ORB metrics */}
                   <div className="grid grid-cols-2 gap-3 mt-4">
                     <div className="p-3 bg-green-50 rounded-lg text-center">
                       <div className="text-green-600 font-bold text-lg">92%</div>
-                      <div className="text-xs text-gray-600">Sprint Velocity</div>
+                      <div className="text-xs text-gray-600">Efficiency Score</div>
                     </div>
                     <div className="p-3 bg-blue-50 rounded-lg text-center">
-                      <div className="text-blue-600 font-bold text-lg">6 mo</div>
-                      <div className="text-xs text-gray-600">Runway</div>
+                      <div className="text-blue-600 font-bold text-lg">24h</div>
+                      <div className="text-xs text-gray-600">Time Saved</div>
                     </div>
                   </div>
                 </div>

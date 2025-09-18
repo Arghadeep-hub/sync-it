@@ -94,6 +94,10 @@ const config: Config = {
             transform: 'translateY(0)',
           },
         },
+        'orbit': {
+          '0%': { transform: 'rotate(0deg) translateX(120px) rotate(0deg)' },
+          '100%': { transform: 'rotate(360deg) translateX(120px) rotate(-360deg)' },
+        },
       },
       animation: {
         'fade-in-up': 'fade-in-up 0.6s ease-out',
@@ -101,6 +105,7 @@ const config: Config = {
         'float': 'float 3s ease-in-out infinite',
         'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
         'slide-up': 'slide-up 0.7s ease-out',
+        'orbit': 'orbit 20s linear infinite',
       },
     },
   },

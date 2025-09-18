@@ -36,23 +36,23 @@ export default function HowItWorksSection() {
   const steps = [
     {
       icon: "🔗",
-      title: "Connect Gmail, Slack, Jira, Calendar",
-      description: "One-time setup to sync all your essential tools"
+      title: "Connect Your Tools",
+      description: "Seamlessly integrate with 50+ popular business tools including Slack, Gmail, Notion, and more"
     },
     {
-      icon: "🌅",
-      title: "Wake up → Get your AI Briefing",
-      description: "Personalized daily summary delivered to your inbox"
+      icon: "🤖",
+      title: "AI Learns Your Business",
+      description: "ORB's AI analyzes your data patterns and learns your unique business processes"
     },
     {
       icon: "🎯",
-      title: "Focus on what matters",
-      description: "AI-prioritized tasks and clear action items"
+      title: "Get Intelligent Insights",
+      description: "Receive personalized recommendations, automated workflows, and predictive analytics"
     },
     {
-      icon: "📤",
-      title: "Share health reports",
-      description: "Keep co-founders, PMs, and investors in the loop"
+      icon: "🚀",
+      title: "Scale with Confidence",
+      description: "Make data-driven decisions and automate operations as you grow your startup"
     }
   ];
 

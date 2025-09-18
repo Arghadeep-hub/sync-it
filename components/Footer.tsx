@@ -6,12 +6,12 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-8 h-8 bg-gradient-to-r from-primary-red to-primary-coral rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">AI</span>
+                <span className="text-white font-bold text-sm">O</span>
               </div>
-              <span className="text-xl font-bold">ControlTower</span>
+              <span className="text-xl font-bold">ORB</span>
             </div>
             <p className="text-gray-400 max-w-md leading-relaxed">
-              One cockpit for your startup. Get daily AI briefings, prioritized tasks, and health dashboards — all in one place.
+              The AI-powered platform that revolutionizes startup operations with intelligent automation, insights, and seamless integrations.
             </p>
           </div>
           
@@ -38,7 +38,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-800 mt-12 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            © 2025 AI ControlTower. All rights reserved. Built for founders, by founders.
+            © 2025 ORB. All rights reserved. Built for founders, by founders.
           </p>
         </div>
       </div>

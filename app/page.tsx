@@ -2,12 +2,12 @@ import dynamic from "next/dynamic";
 
 const Header = dynamic(() => import("@/components/Header"));
 const HeroSection = dynamic(() => import("@/components/HeroSection"));
-const ProblemSection = dynamic(() => import("@/components/ProblemSection"));
-const SolutionSection = dynamic(() => import("@/components/SolutionSection"));
+const EarlyAccessSection = dynamic(() => import("@/components/ProblemSection"));
+const FeaturesSection = dynamic(() => import("@/components/SolutionSection"));
 const HowItWorksSection = dynamic(
   () => import("@/components/HowItWorksSection")
 );
-const SocialProofSection = dynamic(
+const IntegrationsSection = dynamic(
   () => import("@/components/SocialProofSection")
 );
 const FinalCTASection = dynamic(() => import("@/components/FinalCTASection"));
@@ -18,10 +18,10 @@ export default function Home() {
     <main className="min-h-screen">
       <Header />
       <HeroSection />
-      <ProblemSection />
-      <SolutionSection />
+      <EarlyAccessSection />
+      <FeaturesSection />
       <HowItWorksSection />
-      <SocialProofSection />
+      <IntegrationsSection />
       <FinalCTASection />
       <Footer />
     </main>
